@@ -2,10 +2,8 @@
 using namespace std;
 
 int main() {
-  int savings = 100; 
-  savings += 50; // add 50 to savings
-
-  cout << "Total savings: " << savings;
-
+  int x = 5;
+  int y = 3;
+  cout << (x > y); // returns 1 (true) because 5 is greater than 3
   return 0;
 }
