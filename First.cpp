@@ -2,8 +2,11 @@
 using namespace std;
 
 int main() {
-  int x = 5;
-  int y = 3;
-  cout << (x > y); // returns 1 (true) because 5 is greater than 3
-  return 0;
+  int result1 = 2 + 3 * 4;     // 2 + 12 = 14
+  int result2 = (2 + 3) * 4;   // 5 * 4 = 20
 
+  cout << result1 << "\n";
+  cout << result2 << "\n";
+
+  return 0;
+}
