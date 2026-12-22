@@ -7,7 +7,7 @@ int main() {
 
   cout << result1 << "\n";
   cout << result2 << "\n";
-  double price = 9.99;
+  double price = 9.99
   int wholePrice = price;  // double to int
 
   out << wholePrice;
