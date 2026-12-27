@@ -2,15 +2,14 @@
 using namespace std;
 
 int main() {
-  int result1 = 10 - 2 + 5;    // (10 - 2) + 5 = 13
-  int result2 = 10 - (2 + 5);  // 10 - 7 = 3
+  int sum = 7;
+int count = 2;
 
-  cout << result1 << "\n";
-  cout << result2 << "\n";
-  double price = 9.99;
-  int wholePrice = price;  // double to int
+double wrong = sum / count;
+double right = static_cast<double>(sum) / count;
 
-  out << wholePrice;
+cout << wrong << "\n";
+cout << right;
 
   return 0;
 }
