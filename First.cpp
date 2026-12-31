@@ -2,14 +2,16 @@
 using namespace std;
 
 int main() {
-  int sum = 7;
-int count = 2;
+  int maxScore = 500;
+  int userScore = 423;
 
-double wrong = sum / count;
-double right = static_cast<double>(sum) / count;
+  // Convert to double, so the division keeps the decimals
+  double percentage = static_cast<double>(userScore) / maxScore * 100;
 
-cout << wrong << "\n";
-cout << right;
+  // Convert to int, to get whole stars (one star for every 20 percent)
+  int stars = static_cast<int>(percentage / 20);
 
+  cout << "Score: " << percentage << "%\n";
+  cout << "Stars: " << stars;
   return 0;
 }
